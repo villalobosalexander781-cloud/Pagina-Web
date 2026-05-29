@@ -1,0 +1,180 @@
+*{
+  margin: 5px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+header{
+  /*background-color: rgb(255, 255, 255);*/
+  background: url(IMAGENCOBACH/banner.jpg);
+width: 1225px;
+  height: 225px;
+   /*background-position: center;*/
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 50px;
+}
+section#imagen{
+  /*height: 175px;
+    width: 200px;*/
+    /*background-color: white;*/
+    float: right;
+}
+
+section#titulo{
+  /*height: 150px;
+    width: 100px;*/
+    /*background-color: rgb(255, 255, 255);*/
+    /*width: 500px;*/
+    margin: 15px;
+    float: left;
+}
+.titulo{
+    /*background-color: rgb(114, 168, 238);*/
+    margin: 25px;
+    padding: 10px;
+    position: center;
+   height: 150px;
+   /*altura*/
+   width: 700px;
+   /*ancho*/
+    /*border: 3px solid rgb(247, 247, 247) ;*/
+    /*display: flex;*/
+   justify-content: space-between;
+text-shadow: 1px 1px 0 #ccc, 2px 2px 0 #bbb, 3px 3px 0 #aaa;
+text-align: center;
+font-size: 45px;
+/*flex-direction: column;*/
+}
+section#submenu1{
+  /*background-color: black;*/
+  margin: 10px;
+  height: 400px;
+  width: 500px;
+  font-size: 18px;
+  list-style-type: none;
+  color: rgb(0, 0, 0);
+  float: left;
+ text-align: center;
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+section#menu{
+     /*height: 1000px;
+  width: 200px;*/
+  float: left;
+  margin: 25px;
+ /*padding: 150px;*/
+}
+img{
+   margin: 15px;
+   height: 200px;
+   width: 250px;
+  float: right;
+}
+ul{
+    list-style-type: none;
+/*flex-direction: row;*/
+   /*float: center;*/
+}
+nav li a{
+  /*TAMAÑO Y COLOR*/
+text-decoration: none;
+background-color: rgb(36, 169, 231);
+color: white;
+padding: 10px;
+display: block;
+width: 300px;
+/*width: 200px;*/
+text-align: center;
+border-radius: 15px;
+font-size: 13px;
+font-family: 'Courier New', Courier, monospace;
+}
+nav{
+   
+  /*width: 200px;*/
+  /*si no colocar 600px o 800px en width: ;*/
+    margin: 15px;
+    
+    float: center;
+    /*float: left;*/
+    /* margin: auto;*/
+    
+}
+
+nav ul li{
+float: center;
+
+}
+nav li a:hover{
+    background-color: red
+
+}
+.container {
+  padding: 2px;
+}
+
+.split-image-container {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin:  auto;
+}
+
+.quadrant {
+  position: absolute;
+  width: 50%;
+  height: 50%;
+  background-image: url("IMAGENCOBACH/Logocobach.jpg.png");
+  background-size: 200px 200px;
+  transition: transform 0.3s ease;
+  justify-content: space-between;
+}
+
+.quadrant-1 {
+  top: 0;
+  left: 0;
+  background-position: top left;
+}
+
+.quadrant-2 {
+  top: 0;
+  right: 0;
+  background-position: top right;
+}
+
+.quadrant-3 {
+  bottom: 0;
+  left: 0;
+  background-position: bottom left;
+}
+
+.quadrant-4 {
+  bottom: 0;
+  right: 0;
+  background-position: bottom right;
+}
+
+.split-image-container:hover .quadrant-1 {
+  transform: translate(-10px, -10px);
+}
+
+.split-image-container:hover .quadrant-2 {
+  transform: translate(10px, -10px);
+}
+
+.split-image-container:hover .quadrant-3 {
+  transform: translate(-10px, 10px);
+}
+
+.split-image-container:hover .quadrant-4 {
+  transform: translate(10px, 10px);
+}
+
+.container{
+  margin: 10px;
+}
+.split-image-container{
+   margin: 10px;
+}
+/*si quito esto se centra la imagen del cobach*/
